@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>What's For Dinner</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+    <link rel="stylesheet" href="css/bootstrap.min.css" />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+
+  <body>
+    <!-- Navbar -->
+    <nav
+      class="navbar navbar-expand-md bg-white border-bottom shadow-sm py-3 custom-navbar"
+    >
+      <div class="container">
+        <!-- Brand -->
+        <div class="d-flex align-items-center gap-3">
+          <div
+            class="brand-icon d-flex align-items-center justify-content-center rounded-circle text-white flex-shrink-0"
+          >
+            <i class="fa-solid fa-utensils fs-5"></i>
+          </div>
+          <div>
+            <h1 class="h5 mb-0 fw-bold text-dark">What's For Dinner</h1>
+            <p class="text-muted small mb-0">Your daily meal inspiration</p>
+          </div>
+        </div>
+
+        <!-- Mobile Hamburger Toggle Button -->
+        <button
+          class="navbar-toggler border-0 shadow-none"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarActions"
+          aria-controls="navbarActions"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <i class="fa-solid fa-bars fs-4 text-secondary"></i>
+        </button>
+
+        <!-- Collapsible Nav Items -->
+        <div
+          class="collapse navbar-collapse justify-content-end mt-3 mt-md-0"
+          id="navbarActions"
+        >
+          <div
+            class="d-flex flex-column flex-md-row align-items-start align-items-md-center gap-3 pt-3 pt-md-0 border-top border-md-0"
+          >
+            <button
+              class="btn icon-nav-btn text-secondary d-flex align-items-center gap-2 p-0"
+              title="Saved"
+            >
+              <i class="fa-solid fa-bookmark fs-6"></i>
+              <span class="d-md-none small fw-medium">Saved Recipes</span>
+            </button>
+            <button
+              class="btn icon-nav-btn text-secondary d-flex align-items-center gap-2 p-0"
+              title="History"
+            >
+              <i class="fa-solid fa-clock-rotate-left fs-6"></i>
+              <span class="d-md-none small fw-medium">Recent</span>
+            </button>
+            <button
+              class="btn icon-nav-btn text-secondary d-flex align-items-center gap-2 p-0"
+              title="Settings"
+            >
+              <i class="fa-solid fa-gear fs-6"></i>
+              <span class="d-md-none small fw-medium">Settings</span>
+            </button>
+            <div class="d-flex align-items-center gap-2">
+              <img
+                src="assets/imgs/avatar-4.jpg"
+                alt="User Avatar"
+                class="rounded-circle object-fit-cover border border-2 border-warning"
+                width="36"
+                height="36"
+              />
+              <span class="d-md-none small fw-medium text-secondary"
+                >Profile</span
+              >
+            </div>
+          </div>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Main Recipe Card Container -->
+    <main class="container my-3 my-md-5">
+      <div
+        id="recipeCardContainer"
+        class="card recipe-main-card border-0 rounded-4 overflow-hidden"
+      >
+        <!-- Content will be injected dynamically via JS -->
+      </div>
+    </main>
+
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/main.js"></script>
+  </body>
+</html>
